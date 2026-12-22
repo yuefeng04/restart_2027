@@ -1,4 +1,4 @@
-git rm -r --cached .idea
+# ===== 忽略规则 =====
 # ===== Python =====
 __pycache__/
 *.py[cod]
