@@ -1,0 +1,28 @@
+git rm -r --cached .idea
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ===== 密钥与环境变量（绝对不能提交）=====
+.env
+*.key
+
+# ===== 数据与模型（代码入库，数据不入库）=====
+data/raw/
+*.pkl
+*.h5
+*.pth
+*.pkl.gz
+
+# ===== IDE 配置 =====
+.idea/
+.vscode/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== 系统文件 =====
+Thumbs.db
+.DS_Store
