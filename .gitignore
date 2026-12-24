@@ -26,3 +26,12 @@ data/raw/
 # ===== 系统文件 =====
 Thumbs.db
 .DS_Store
+
+# ===== 运行产物（每次跑都会重新生成）=====
+*.log
+explain_output.json
+explanation.json
+
+*.png
+outputs/
+
