@@ -31,6 +31,7 @@ Thumbs.db
 *.log
 explain_output.json
 explanation.json
+metrics_baseline.json
 
 *.png
 outputs/
